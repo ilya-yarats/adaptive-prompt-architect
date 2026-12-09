@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/ilya-yarets/adaptive-prompt-architect/actions/workflows/validate.yml"><img src="https://github.com/ilya-yarets/adaptive-prompt-architect/actions/workflows/validate.yml/badge.svg?branch=main" alt="Package checks"></a>
+  <a href="https://github.com/ilya-yarats/adaptive-prompt-architect/actions/workflows/validate.yml"><img src="https://github.com/ilya-yarats/adaptive-prompt-architect/actions/workflows/validate.yml/badge.svg?branch=main" alt="Package checks"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0B1020.svg" alt="MIT License"></a>
 </p>
 
@@ -28,7 +28,7 @@ It is an open, context-aware **Agent Skill with documented setup for Codex, Clau
 With Codex, install the skill from GitHub using the bundled skill installer:
 
 ```text
-$skill-installer Install the prompt-architect skill from https://github.com/ilya-yarets/adaptive-prompt-architect/tree/main/skills/prompt-architect
+$skill-installer Install the prompt-architect skill from https://github.com/ilya-yarats/adaptive-prompt-architect/tree/main/skills/prompt-architect
 ```
 
 Then invoke it with a rough task:
@@ -174,4 +174,4 @@ This is an instructions-only package: no MCP server, API key, telemetry, or back
 
 ---
 
-Created by [Ilia](https://github.com/ilya-yarets) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Support](SUPPORT.md)
+Created by [Ilia](https://github.com/ilya-yarats) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Support](SUPPORT.md)

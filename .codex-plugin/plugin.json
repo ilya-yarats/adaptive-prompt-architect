@@ -4,10 +4,10 @@
   "description": "Turns noisy requests into focused prompts or finished work by reconstructing intent, using context selectively, and preserving scope.",
   "author": {
     "name": "Ilia",
-    "url": "https://github.com/ilya-yarets"
+    "url": "https://github.com/ilya-yarats"
   },
-  "homepage": "https://github.com/ilya-yarets/adaptive-prompt-architect",
-  "repository": "https://github.com/ilya-yarets/adaptive-prompt-architect",
+  "homepage": "https://github.com/ilya-yarats/adaptive-prompt-architect",
+  "repository": "https://github.com/ilya-yarats/adaptive-prompt-architect",
   "license": "MIT",
   "keywords": [
     "agent skill",
@@ -34,9 +34,9 @@
     "capabilities": [
       "Interactive"
     ],
-    "websiteURL": "https://github.com/ilya-yarets/adaptive-prompt-architect",
-    "privacyPolicyURL": "https://github.com/ilya-yarets/adaptive-prompt-architect/blob/main/PRIVACY.md",
-    "termsOfServiceURL": "https://github.com/ilya-yarets/adaptive-prompt-architect/blob/main/TERMS.md",
+    "websiteURL": "https://github.com/ilya-yarats/adaptive-prompt-architect",
+    "privacyPolicyURL": "https://github.com/ilya-yarats/adaptive-prompt-architect/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/ilya-yarats/adaptive-prompt-architect/blob/main/TERMS.md",
     "defaultPrompt": [
       "Turn my rough request into focused work without expanding its scope.",
       "Turn my latest message into a copy-ready prompt only.",

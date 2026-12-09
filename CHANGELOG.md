@@ -30,5 +30,5 @@ This file records user-visible changes to Adaptive Prompt Architect. The package
 - Hardened source-authority handling and public security controls.
 - Added behavior eval specifications for indirect prompt injection and confirmation preservation.
 
-[0.2.0]: https://github.com/ilya-yarets/adaptive-prompt-architect/compare/v0.1.2...v0.2.0
-[0.1.2]: https://github.com/ilya-yarets/adaptive-prompt-architect/releases/tag/v0.1.2
+[0.2.0]: https://github.com/ilya-yarats/adaptive-prompt-architect/compare/v0.1.2...v0.2.0
+[0.1.2]: https://github.com/ilya-yarats/adaptive-prompt-architect/releases/tag/v0.1.2
