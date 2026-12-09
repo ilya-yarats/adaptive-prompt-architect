@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/ilya-yarets/adaptive-prompt-architect/actions/workflows/validate.yml"><img src="https://github.com/ilya-yarets/adaptive-prompt-architect/actions/workflows/validate.yml/badge.svg?branch=main" alt="Проверки пакета"></a>
+  <a href="https://github.com/ilya-yarats/adaptive-prompt-architect/actions/workflows/validate.yml"><img src="https://github.com/ilya-yarats/adaptive-prompt-architect/actions/workflows/validate.yml/badge.svg?branch=main" alt="Проверки пакета"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0B1020.svg" alt="Лицензия MIT"></a>
 </p>
 
@@ -23,7 +23,7 @@ Adaptive Prompt Architect — открытый контекстный **Agent Sk
 В Codex установите skill из GitHub через встроенный установщик:
 
 ```text
-$skill-installer Установи skill prompt-architect из https://github.com/ilya-yarets/adaptive-prompt-architect/tree/main/skills/prompt-architect
+$skill-installer Установи skill prompt-architect из https://github.com/ilya-yarats/adaptive-prompt-architect/tree/main/skills/prompt-architect
 ```
 
 После этого передайте ему сырой запрос:
@@ -167,4 +167,4 @@ adaptive-prompt-architect/
 
 ---
 
-Автор: [Ilia](https://github.com/ilya-yarets) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Support](SUPPORT.md)
+Автор: [Ilia](https://github.com/ilya-yarats) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Support](SUPPORT.md)

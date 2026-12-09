@@ -33,6 +33,6 @@ Instructions influence model behavior but cannot enforce the host product's secu
 
 ## Private reporting
 
-Use [GitHub private vulnerability reporting](https://github.com/ilya-yarets/adaptive-prompt-architect/security/advisories/new). Do not disclose a suspected vulnerability in a public issue. Include the affected version or commit, a concise impact description, reproduction steps, and synthetic or redacted evidence only.
+Use [GitHub private vulnerability reporting](https://github.com/ilya-yarats/adaptive-prompt-architect/security/advisories/new). Do not disclose a suspected vulnerability in a public issue. Include the affected version or commit, a concise impact description, reproduction steps, and synthetic or redacted evidence only.
 
 Last updated: August 23, 2026.
